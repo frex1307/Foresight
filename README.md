@@ -23,7 +23,7 @@ Foresight aggregates growth signals across YouTube, TikTok, X, GitHub, Spotify, 
 
 ```bash
 # 1. Clone
-git clone https://github.com/your-org/foresight.git
+git clone https://github.com/frex1307/foresight.git
 cd foresight
 
 # 2. Install dependencies
