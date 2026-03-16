@@ -1,0 +1,12 @@
+{
+  "crons": [
+    { "path": "/api/cron/discover-github",       "schedule": "0 4 * * *"  },
+    { "path": "/api/cron/discover-twitter",      "schedule": "30 4 * * *" },
+    { "path": "/api/cron/scrape?batch=0",        "schedule": "0 6 * * *"  },
+    { "path": "/api/cron/scrape?batch=1",        "schedule": "10 6 * * *" },
+    { "path": "/api/cron/scrape?batch=2",        "schedule": "20 6 * * *" },
+    { "path": "/api/cron/scrape?batch=3",        "schedule": "30 6 * * *" },
+    { "path": "/api/cron/scrape?batch=4",        "schedule": "40 6 * * *" },
+    { "path": "/api/cron/scrape?batch=5",        "schedule": "50 6 * * *" }
+  ]
+}

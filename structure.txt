@@ -1,0 +1,49 @@
+foresight/
+├── app/
+│   ├── (auth)/
+│   │   ├── login/page.tsx
+│   │   └── layout.tsx
+│   ├── (dashboard)/
+│   │   ├── dashboard/page.tsx
+│   │   ├── creators/
+│   │   │   ├── page.tsx
+│   │   │   └── [id]/page.tsx
+│   │   ├── watchlist/page.tsx
+│   │   ├── alerts/page.tsx
+│   │   └── layout.tsx
+│   ├── api/
+│   │   ├── scout/route.ts
+│   │   ├── creators/route.ts
+│   │   ├── watchlist/route.ts
+│   │   └── alerts/route.ts
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx          ← landing page
+├── components/
+│   ├── ui/
+│   │   ├── button.tsx
+│   │   ├── card.tsx
+│   │   ├── badge.tsx
+│   │   └── input.tsx
+│   ├── creator-card.tsx
+│   ├── score-ring.tsx
+│   ├── trend-chart.tsx
+│   ├── watchlist-row.tsx
+│   └── nav.tsx
+├── lib/
+│   ├── birdeye.ts
+│   ├── helius.ts
+│   ├── scorer.ts
+│   ├── supabase.ts
+│   └── utils.ts
+├── hooks/
+│   ├── use-creators.ts
+│   └── use-watchlist.ts
+├── types/
+│   └── index.ts
+├── public/
+│   └── og.png
+├── .env.example
+├── next.config.ts
+├── tailwind.config.ts
+└── package.json
